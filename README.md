@@ -649,10 +649,3 @@ Order matters: if you destroy the platform first, the apps stack can no longer r
 
 This project is licensed under the Apache 2.0 License. See the [LICENSE](LICENSE) file for details.
 
-## Related service modules
-
-- [Reusable EKS workload module](https://github.com/Roslaan001/terraform-aws-eks-nitro-sandbox-workload)
-- [ECS Nitro Sandbox module](https://github.com/Roslaan001/terraform-aws-ecs-nitro-sandboxes)
-- [EC2 Nitro Sandbox module](https://github.com/Roslaan001/terraform-aws-ec2-nitro-sandboxes)
-
-Each repository manages one AWS compute path. Use this repository for EKS workloads; see the related repositories for the current ECS and direct EC2 implementation status.
