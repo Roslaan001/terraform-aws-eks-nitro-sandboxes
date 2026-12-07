@@ -651,6 +651,7 @@ This project is licensed under the Apache 2.0 License. See the [LICENSE](LICENSE
 
 ## Related service modules
 
+- [Reusable EKS workload module](https://github.com/Roslaan001/terraform-aws-eks-nitro-sandbox-workload)
 - [ECS Nitro Sandbox module](https://github.com/Roslaan001/terraform-aws-ecs-nitro-sandboxes)
 - [EC2 Nitro Sandbox module](https://github.com/Roslaan001/terraform-aws-ec2-nitro-sandboxes)
 
